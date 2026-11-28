@@ -1,0 +1,12 @@
+3class lr
+3class nb
+3class cart
+3class svm
+3class knn
+3class rf
+binary lr
+binary nb
+binary cart
+binary svm
+binary knn
+binary rf

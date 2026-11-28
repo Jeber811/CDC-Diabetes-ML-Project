@@ -1,0 +1,9 @@
+rows 253680; features 21 (binary 14, ordinal 4, count 3); missing values 0
+class 0 No diabetes: 213703 (84.24%)
+class 1 Prediabetes: 4631 (1.83%)
+class 2 Diabetes: 35346 (13.93%)
+exact duplicate rows (features+label): 23899; duplicate feature vectors: 25772
+test rows whose feature vector also appears in train: 12.90%
+split train/val/test: 177576/38052/38052 (70/15/15, stratified on Diabetes_012, random_state=42)
+UCI Diabetes_binary counts prediabetes as 0: 4631 of 4631 prediabetes rows
+majority-class accuracy (predict all 'No diabetes'): 0.8424  -> accuracy is not informative; we report macro-F1, balanced accuracy, AUROC
