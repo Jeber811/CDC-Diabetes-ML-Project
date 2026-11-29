@@ -18,7 +18,7 @@ SKIP_TAG_PREFIXES = ("smoke", "check", "diag")
 def family(inp: str, model: str) -> str:
     if model.startswith("ensemble"):
         return "ensemble"
-    if model in ("lr", "nb", "cart", "rf", "svm", "knn"):
+    if model in ("lr", "nb", "cart", "rf", "svm", "knn", "mog", "ordlr"):
         return "classical"
     if model == "xgb":
         return "boosting"

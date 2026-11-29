@@ -49,7 +49,7 @@ def save_run(d: dict, model: str, seed: int, proba_val, proba_test, fit_seconds=
            "class_scale": json.dumps(np.round(scale, 3).tolist()),
            **{f"test_{k}": v for k, v in m_test.items() if k != "confusion"},
            "host": socket.gethostname(), "time": time.strftime("%Y-%m-%d %H:%M")}
-    (run_dir / "metrics.json").write_text(json.dumps({"record": rec, "val": m_val, "test": m_test, "test_tuned": m_test_tuned,
+    (run_dir / "metrics.json").write_text(json.dumps({"record": rec, "split": d.get("split", "random"), "val": m_val, "test": m_test, "test_tuned": m_test_tuned,
                                                       "params": params or {}}, indent=1, default=str))
     results = ROOT / "results" / f"results_{label}.csv"
     results.parent.mkdir(exist_ok=True)

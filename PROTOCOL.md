@@ -60,3 +60,13 @@ Ensembles are built from the saved **val** probabilities only:
 - weights are tuned on val
 
 They are then scored once on test. This avoids the flaw in Wang 2026, which chose members using test results.
+
+## 9. Group notebook models and the group-aware split (added 11/29)
+- The notebook models (Liam: k-NN, MoG, ordinal LR; Michel: SVM) are re-implemented in `classical/run_classical.py` with the
+  notebooks' preprocessing (`--input std7`: StandardScaler fit on train for BMI, MentHlth, PhysHlth, GenHlth, Age, Education,
+  Income; binary columns kept 0/1; `common.data.notebook_features`) and the notebooks' grids, and saved with `save_run`.
+  `--select argmax --tag check_nb` reproduces each notebook's own selection (k-NN 0.403, MoG 0.427, ordinal 0.421 test macro-F1).
+- Chuck's group-aware split (`common.data.make_group_split`, copied from the EDA notebook) keeps identical 21-feature profiles in
+  one partition (177,575 / 38,053 / 38,052; 0 shared profiles). It is a robustness check, not the main split: it lives in a
+  separate checkout whose `splits/split_kind.txt` says `group` (`python -m common.data --make-split --kind group`), and
+  `analysis/compare_splits.py` compares the two splits' summaries. `load_split()` returns `d["split"]`; `save_run` records it.

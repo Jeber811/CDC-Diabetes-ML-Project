@@ -1,0 +1,19 @@
+3class svm
+binary svm
+3class knn
+3class rf
+binary knn
+binary rf
+3class knn --input std7
+binary knn --input std7
+3class lr
+3class nb
+3class cart
+binary lr
+binary nb
+binary cart
+3class mog
+3class ordlr
+3class svm --input std7
+binary mog
+binary svm --input std7

@@ -19,6 +19,8 @@ if [ "${STEPS:-all}" = "data" ]; then
   run python -m analysis.data_stats
   exit 0
 fi
+echo "split: $(cat splits/split_kind.txt 2>/dev/null || echo random)"
+[ -n "${DATA_STATS:-}" ] && run python -m analysis.data_stats
 echo "rows per label (tag '' = main):"; for f in results/results_*.csv nn/results/results_*.csv; do [ -f "$f" ] && echo "$f $(($(wc -l < $f) - 1))"; done
 for lab in 3class binary; do
   run python -m analysis.ensembles --label $lab
@@ -28,7 +30,9 @@ for lab in 3class binary binary_wang; do
   run python -m analysis.summarize --label $lab
 done
 run python -m nn.diag_duplicates
-for lab in 3class binary; do
-  run python -m analysis.heatmaps --label $lab
-done
+if [ -z "${NO_HEATMAPS:-}" ]; then   # 11/29: NO_HEATMAPS=1 when only classical models changed (IG uses the NN runs)
+  for lab in 3class binary; do
+    run python -m analysis.heatmaps --label $lab
+  done
+fi
 echo "POST DONE"
