@@ -38,6 +38,8 @@ pdfproducer={PDFLaTeX},%
 %         Numbers come from the repo (main @ 0ef8d20: results/*.csv|tex, figures/*.pdf); do not edit them by hand
 %         unless you also change the repo. Before exporting the submission PDF, hide all boxes with
 %         \usepackage[disable,colorinlistoftodos]{todonotes} (line ~14) and delete \listoftodos below.
+% 29 Nov. (late) Related-work subsection (from Jake's literature notes) + Discussion rewritten as a comparison with
+%         prior studies + Wang-style binary table (Appendix). Wang 2026 full text was paywalled: no numbers quoted from it.
 % 29 Nov. draft.tex: teammates' models (SVM, MoG, ordinal LR, k-NN notebooks) re-run under the shared protocol,
 %         group-aware split as a robustness check, verified bibliography (literature_draft.bib).
 % 28 Nov. Group draft generated from the repo (github.com/Jeber811/CDC-Diabetes-ML-Project, PR #1). All numbers come
@@ -113,6 +115,40 @@ so the mapping is best learned from data.
 \paragraph{Metrics.} Because 84.2\% of respondents are in the majority class, accuracy is misleading. The primary
 metric is macro-averaged F1; we also report balanced accuracy, per-class recall (prediabetes recall in particular),
 AUROC and PR-AUC, plus training and prediction time.
+
+\subsubsection{Related work}
+\review{Jake: built from your literature notes (ML report PDF). Wang et al.\ 2026 is paywalled, so none of their numbers
+are quoted; if you have the PDF, add their best result and setting to the last Discussion paragraph. The NCTD
+sentence quoted in your notes (``no single method is universally optimal\dots'') is not in the paper's abstract, so it
+is left out until someone checks it in the full text.}
+\paragraph{Tabular-to-image converters.} DeepInsight \citep{sharma2019deepinsight} places the features on a 2-D grid
+from a t-SNE embedding of the feature columns. IGTD \citep{zhu2021igtd} assigns features to pixels so that pixel
+distances match feature dissimilarities; its authors report that CNNs on IGTD images predicted anti-cancer drug
+response better than CNNs on other image representations and than models trained on the original table. LM-IGTD
+\citep{gomezmartinez2024lmigtd} adapts IGTD to low-dimensional, mixed-type data such as ours; with a CNN it beat all
+traditional models on 5 of 12 datasets and was close to the best one on the rest. NCTD \citep{nctd2025} instead
+draws each row with rotations, translations and reflections, and beat most competing methods on 9 of 10 benchmark
+datasets. \citet{wang2026diabetes} call these two families ``structure-preserving feature arrangement'' (IGTD) and
+``direct value-based spatial encoding'' (NCTD).
+
+\paragraph{Converters for clinical prediction.} \citet{medeiros2023comparative} compared converters for classifying
+arboviruses and found that even a CNN with one convolutional layer reaches metrics comparable to a grid-searched
+XGBoost on the original table, and that tuning the CNN further did not significantly help; their methods are the
+template for ours. \citet{wang2026diabetes} work on the same BRFSS data as we do: they turn rows into images with IGTD
+and NCTD, train several CNN pipelines and combine them in a stacking ensemble.
+
+\paragraph{Tabular baselines and limits.} On 45 benchmark datasets, \citet{grinsztajn2022why} find that tree-based
+models remain state-of-the-art on medium-sized tabular data, and name three challenges for neural networks: robustness
+to uninformative features, preserving the orientation of the data, and learning irregular functions. On this very
+dataset, \citet{ceiling2026} estimate the best achievable performance and find that well-tuned gradient boosting
+nearly reaches it, so the limit lies in the measurements rather than in the learner.
+
+\paragraph{What this study adds.} To our knowledge, none of the converter studies above compares designed layouts with
+random placements of the same features, so it remains open whether the arrangement itself is what helps. We add
+(i) a random-layout control (20 random layouts) and a deliberately bad anti-IGTD layout; (ii) IGTD computed on the raw
+21 features; (iii) three seeds per configuration and paired significance tests; (iv) the 3-class task with prediabetes
+kept as its own class; (v) Integrated-Gradients heatmaps that map every network back to the 21 features; and (vi) one
+shared protocol for all of the group's models, re-checked on a group-aware split.
 
 \subsubsection{Data description}
 The dataset \citep{teboul2021kaggle,uci891} has 253{,}680 rows, 21 features and no missing values
@@ -482,13 +518,42 @@ sets contain different rows, so the comparison is unpaired.}
         information. The notebooks' argmax numbers are therefore lower than the table's (Appendix Table~\ref{tab:repro}).
 \end{itemize}
 
-\subsubsection{Discussion}
-Our results agree with \citet{grinsztajn2022why}: on medium-sized tabular data, tree ensembles remain the reference,
-and converting rows to images does not give a CNN an advantage. They also fit \citet{ceiling2026}, who find that
-tuned gradient boosting nearly reaches the estimated best achievable performance on this dataset; the narrow band in
-which every model lands suggests that the limit is the information in 21 self-reported survey answers rather than the
-learner. The random-layout control, which earlier converter studies \citep{medeiros2023comparative,wang2026diabetes}
-did not include, is what reveals that the CNN gains are not due to the image structure.
+\subsubsection{Discussion and comparison with prior studies}
+\review{Everyone: this is where our results are placed against the related work in Section~2.1. Check that each
+comparison is fair to the cited paper.}
+\paragraph{CNNs vs.\ trees.} Our results agree with \citet{grinsztajn2022why} and \citet{medeiros2023comparative}: CNNs
+on image inputs reach XGBoost's macro-F1 but do not beat it, and XGBoost keeps the best AUROC. As
+\citet{medeiros2023comparative} found for arboviruses, a small CNN is enough: the larger Medeiros and Wang
+architectures change macro-F1 by at most 0.003 (RQ3).
+
+\paragraph{Converters.} The converter papers report gains from IGTD, LM-IGTD and NCTD on their own benchmarks
+\citep{zhu2021igtd,gomezmartinez2024lmigtd,nctd2025}. On BRFSS we see no such gain: designed, value-drawn, random and
+anti-IGTD images all score within about 0.005 of each other (Figure~\ref{fig:random}), and Integrated Gradients shows
+every network using the same five features. A likely reason is the data. Our 21 features are few and mostly binary,
+so there is little neighbourhood structure among them for a convolution to exploit, unlike the many correlated
+gene-expression features IGTD was designed for. Because the layout is a fixed linear map of the same 21 values, a CNN
+can learn the same function under any arrangement, which also sidesteps the ``orientation'' challenge of
+\citet{grinsztajn2022why}. The random-layout control is what separates ``a CNN works on these images'' from ``the image
+structure helps''.
+
+\paragraph{Ensembles.} \citet{wang2026diabetes} combine CNNs in a stacking ensemble. Under our protocol, stacking CNNs
+only lowers macro-F1 to 0.449 (while raising prediabetes recall to 0.193), stacking all models does not beat XGBoost,
+and greedy selection keeps a single member. Since every member relies on the same features, the members make similar
+errors and leave little diversity for an ensemble to exploit.
+
+\paragraph{Where the ceiling is.} All 22 single models land between 0.428 and 0.467 (21 of them within 0.446--0.467), the
+group-aware split changes almost nothing, and at least 1{,}945 rows cannot all be classified correctly by any model.
+This matches \citet{ceiling2026}: on BRFSS the bottleneck is the measurement channel (21 self-reported survey
+answers), not the learner. Better prediabetes detection is therefore more likely to come from better measurements,
+such as laboratory values, than from another model.
+
+\paragraph{Comparing numbers across studies.} The Kaggle release of the dataset \citep{teboul2021kaggle} also ships a
+binary version and a class-balanced 50/50 subset, and results on those, often given as accuracy, are not comparable
+with ours. With 84.2\% of respondents in the majority class, predicting ``no diabetes'' for everyone already gives
+3-class accuracy 0.842 but macro-F1 only 0.30. For a closer comparison with \citet{wang2026diabetes} we also ran
+their binary label (prediabetes and diabetes vs.\ no diabetes) on the full, imbalanced data (Appendix
+Table~\ref{tab:wangbin}). XGBoost and the best CNN (small CNN on DeepInsight images) both reach a test macro-F1 of
+0.689 (AUROC 0.826 vs.\ 0.825), and IGTD and NCTD images score 0.686, the same picture as on the 3-class task.
 
 \subsubsection{Conclusions}
 \review{Everyone: agree with these answers and the future work before submitting.}
@@ -560,6 +625,15 @@ validation-tuned rule (as for every other model in Table~\ref{tab:main3}). MoG: 
 \resizebox{\textwidth}{!}{\input{tables/summary_binary.tex}}
 \caption{Binary results (diabetes vs.\ no diabetes or prediabetes; test set).}
 \label{tab:mainbin}
+\end{table}
+
+\paragraph{Binary task with the label of \citet{wang2026diabetes}.}
+\begin{table}[h]
+\centering\scriptsize
+\resizebox{\textwidth}{!}{\input{tables/summary_binary_wang.tex}}
+\caption{Binary task with prediabetes merged into the positive class (prediabetes or diabetes vs.\ no diabetes), as in
+\citet{wang2026diabetes}; full imbalanced data, same split and protocol (test set).}
+\label{tab:wangbin}
 \end{table}
 
 \paragraph{Group-aware split, binary task.}
