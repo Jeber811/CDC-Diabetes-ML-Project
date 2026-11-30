@@ -34,6 +34,10 @@ pdfproducer={PDFLaTeX},%
 % Changelog
 % 26 Oct. First version
 % 30 Oct. Removed page length indicators. Added appendix, question section and some extra explanations.
+% 29 Nov. FINAL REVIEW VERSION. In Overleaf: Menu -> Main document -> draft.tex (main.tex is the older copy).
+%         Numbers come from the repo (main @ 0ef8d20: results/*.csv|tex, figures/*.pdf); do not edit them by hand
+%         unless you also change the repo. Before exporting the submission PDF, hide all boxes with
+%         \usepackage[disable,colorinlistoftodos]{todonotes} (line ~14) and delete \listoftodos below.
 % 29 Nov. draft.tex: teammates' models (SVM, MoG, ordinal LR, k-NN notebooks) re-run under the shared protocol,
 %         group-aware split as a robustness check, verified bibliography (literature_draft.bib).
 % 28 Nov. Group draft generated from the repo (github.com/Jeber811/CDC-Diabetes-ML-Project, PR #1). All numbers come
@@ -44,6 +48,13 @@ pdfproducer={PDFLaTeX},%
 \homework{Report Assignment 3}{Dr. Jakub Tomczak}{Jake Weber, 5434585}{Liam Russell, [ID]}{[Michel: full name], [ID]}{Thuc Luong, 5367224}
 
 \missing{Student ID for Liam, and Michel's full name and student ID (cover box above).}
+\review{HOW TO REVIEW (delete this box when done). Red = information we still have to add; yellow = please read and
+confirm or edit, then delete the box. Owners: \textbf{Thuc} --- 2.1 data description and the group-aware split (2.3
+robustness); \textbf{Liam} --- k-NN, MoG and ordinal regression (2.2 ``Group notebook models'' and Appendix
+Table~\ref{tab:repro}); \textbf{Michel} --- SVM (same places); \textbf{Jake} --- converters, CNNs, ensembles, tests,
+Integrated Gradients; \textbf{everyone} --- research questions, conclusions, contributions. All numbers are generated
+by the repo scripts; if something looks wrong, tell Jake rather than editing a number. Finally: hide the boxes (see
+the comment at the top of the file), recompile, check the page breaks, export PDF, submit on Webcourses.}
 \listoftodos[Open review items]
 
 % SECTION
@@ -97,6 +108,8 @@ so the mapping is best learned from data.
   \item[RQ5] Can the minority prediabetes class be detected at all?
 \end{enumerate}
 
+\review{Everyone: are these the five research questions we want? Section 2.3 ``Conclusions'' answers them in this order.}
+
 \paragraph{Metrics.} Because 84.2\% of respondents are in the majority class, accuracy is misleading. The primary
 metric is macro-averaged F1; we also report balanced accuracy, per-class recall (prediabetes recall in particular),
 AUROC and PR-AUC, plus training and prediction time.
@@ -124,6 +137,11 @@ them, as the repetitions are plausible given the nature of survey responses, and
 
 These 1{,}834 conflicting profiles contain 6{,}120 rows; since a classifier must give every copy of a profile the same
 answer, at least 1{,}945 rows (the minority labels inside those profiles) cannot be classified correctly by any model.
+
+\review{Thuc: your duplicate, conflicting-profile and group-split text is kept here, but the group-aware split is
+presented as a robustness check (all main results use the random stratified split that every notebook used; the
+group split is in Section~\ref{sec:robust}). Please check the wording and the numbers (1{,}834 conflicting profiles,
+6{,}120 rows, 1{,}945 unwinnable rows, 3{,}782 shared train/test profiles).}
 
 \paragraph{Split.} The main split is 70/15/15 train/validation/test, stratified on the 3-class label
 (\texttt{random\_state}=42; 177{,}576 / 38{,}052 / 38{,}052 rows), the split used in every group notebook. The training
@@ -229,19 +247,25 @@ scored with the same metrics and their probabilities can enter the ensembles and
         order no diabetes $<$ prediabetes $<$ diabetes:
         \begin{equation}
           \begin{gathered}
-          P(y\le j\mid\mathbf{x})=\sigma(\theta_j-\mathbf{x}^\top\boldsymbol\beta),\quad j\in\{0,1\},\ \theta_0<\theta_1,\\
+          P(y\le j\mid\mathbf{x})=\sigma(\theta_j-\mathbf{x}^\top\boldsymbol\beta),\quad j\in\{0,1\},\\
           P(y=1\mid\mathbf{x})=\sigma(\theta_1-\mathbf{x}^\top\boldsymbol\beta)-\sigma(\theta_0-\mathbf{x}^\top\boldsymbol\beta),
           \end{gathered}
         \end{equation}
-        fitted with L-BFGS on the (optionally class-balanced) negative log-likelihood plus
+        with thresholds $\theta_0<\theta_1$, fitted with L-BFGS on the (optionally class-balanced) negative log-likelihood plus
         $\tfrac{\lambda}{2}\lVert\boldsymbol\beta\rVert^2$, $\lambda\in\{0,10^{-3},10^{-2}\}$. Three-class task only.
 \end{itemize}
+\review{Liam: check the $k$-NN, MoG and ordinal-regression bullets (grids, optimiser, equations).
+Michel: check the SVM bullet (objective, $C$ grid, prediabetes multiplier, Platt calibration). Your notebooks' own
+test numbers are reproduced in Appendix Table~\ref{tab:repro}.}
 \noindent\textbf{Reproduction check.} Selecting each model with its notebook's own rule (validation macro-F1 under
 plain argmax) inside the pipeline reproduces the notebooks' test macro-F1: $k$-NN 0.403 ($k=3$), MoG 0.427
 ($M=1$), ordinal regression 0.421 (balanced, $\lambda=0.01$). The SVM notebook reports 0.448 for the uncalibrated
 \texttt{LinearSVC}; after the Platt calibration that the pipeline needs for probabilities, argmax gives 0.395 and the
 validation-tuned rule 0.450. In the tables these models are selected and reported like every other model
 (validation-tuned rule), so their numbers can differ slightly from the notebooks' (Appendix Table~\ref{tab:repro}).
+
+\review{Jake: final read of 2.2 (converters, architectures, objective, ensembles, tests). Figure~\ref{fig:pipeline}
+is the architecture/pipeline figure the template asks for.}
 
 \subsubsection{Tabular-to-image representations}
 \begin{figure}[t]
@@ -330,6 +354,9 @@ across layouts.
 \subsection{Results \& discussion (10pts)}
 % =====================================================================================================================
 \subsubsection{Main results}
+\review{Everyone: all values in 2.3 come from the summary, significance and split-comparison files in the repo's
+results folder (commit 0ef8d20). Please check the wording and whether each claim follows
+from the table or figure it cites.}
 Table~\ref{tab:main3} lists every model on the 3-class task, sorted by validation macro-F1 (the selection criterion);
 Figure~\ref{fig:compare} shows the same comparison. The striking pattern is how close everything is: 21 of the 22
 single-model configurations reach a test macro-F1 between 0.446 and 0.467; only the mixture of Gaussians is lower
@@ -347,8 +374,8 @@ whose diagonal Gaussians fit binary and ordinal answers poorly, is the weakest m
 \begin{table}[t]
 \centering\scriptsize
 \resizebox{\textwidth}{!}{\input{tables/summary_3class.tex}}
-\caption{3-class results (test set). $^{\dagger}$Decision rule tuned on validation. Ensembles and deterministic models
-have a single run (sd 0). The greedy ensembles' validation score is optimistic, because their members were chosen on it.}
+\caption{3-class results (test set). $^{\dagger}$Decision rule tuned on validation. Input ``std7'' = the group
+notebooks' preprocessing; ``mixed'' = ensemble. Ensembles and deterministic models have a single run (sd 0). The greedy ensembles' validation score is optimistic, because their members were chosen on it.}
 \label{tab:main3}
 \end{table}
 
@@ -412,6 +439,8 @@ these 21 survey answers, and they make up only 695 test rows.
 \end{figure}
 
 \subsubsection{Robustness checks}\label{sec:robust}
+\review{Thuc: this is the re-run of every model on your group-aware split. Check that the description matches
+your notebook (Section~2.1).}
 \paragraph{Group-aware split.} Under the main split, 12.9\% of test rows have an exact feature profile that
 also occurs in training, so a model could in principle score well by memorising profiles. We therefore re-ran every
 main configuration (classical and notebook models, XGBoost, MLP and CNNs; 3 seeds; 5 random layouts) on the group-aware
@@ -448,8 +477,9 @@ sets contain different rows, so the comparison is unpaired.}
         in profiles whose copies carry different labels, so no model can classify them all correctly.
   \item \textbf{Seeds.} Seed standard deviations (0.001--0.003) are as large as most gaps between models, which is why
         we test differences with paired bootstraps rather than reading the table.
-  \item \textbf{Decision rule.} Under argmax, macro-F1 drops by 0.01--0.09 depending on the model (most for XGBoost
-        and $k$-NN); the tuned rule is fit on validation only, so it does not leak test information.
+  \item \textbf{Decision rule.} Under argmax, macro-F1 drops by 0.004 (MoG) to 0.092 ($k$-NN) depending on the
+        model (0.07 for XGBoost and CART); the tuned rule is fit on validation only, so it does not leak test
+        information. The notebooks' argmax numbers are therefore lower than the table's (Appendix Table~\ref{tab:repro}).
 \end{itemize}
 
 \subsubsection{Discussion}
@@ -461,9 +491,11 @@ learner. The random-layout control, which earlier converter studies \citep{medei
 did not include, is what reveals that the CNN gains are not due to the image structure.
 
 \subsubsection{Conclusions}
+\review{Everyone: agree with these answers and the future work before submitting.}
 \begin{enumerate}
   \item \textbf{RQ1 (CNNs vs.\ baselines):} \emph{Partly.} CNNs on tabular-to-image inputs beat the classical
-        baselines but only tie XGBoost and the MLP, and have a lower AUROC than XGBoost.
+        baselines on the main split (by 0.011, not significant on the group-aware split) but only tie XGBoost and the
+        MLP, and have a lower AUROC than XGBoost.
   \item \textbf{RQ2 (converters):} \emph{No effect.} Designed, random and deliberately bad layouts perform the same,
         and all networks use the same features.
   \item \textbf{RQ3 (architectures):} \emph{Negligible effect} (at most 0.003 macro-F1).
@@ -500,6 +532,7 @@ models, group-split re-runs). Liam Russell: $k$-NN, mixture-of-Gaussians and ord
 correspondence with the instructor. [Michel: full name]: SVM notebook (class weighting and prediabetes-weight study).
 Thuc Luong: dataset preparation (Kaggle 3-class version), exploratory data analysis notebook, duplicate and
 conflicting-profile analysis, group-aware split.
+\review{Each member: confirm your contribution line.}
 
 \paragraph{Notebook reproduction.}
 \begin{table}[h]
@@ -527,6 +560,14 @@ validation-tuned rule (as for every other model in Table~\ref{tab:main3}). MoG: 
 \resizebox{\textwidth}{!}{\input{tables/summary_binary.tex}}
 \caption{Binary results (diabetes vs.\ no diabetes or prediabetes; test set).}
 \label{tab:mainbin}
+\end{table}
+
+\paragraph{Group-aware split, binary task.}
+\begin{table}[h]
+\centering\scriptsize
+\resizebox{0.75\textwidth}{!}{\input{tables/split_comparison_binary.tex}}
+\caption{Binary task: test macro-F1 (validation-tuned rule) on the random and the group-aware split.}
+\label{tab:splitbin}
 \end{table}
 
 \begin{figure}[h]
