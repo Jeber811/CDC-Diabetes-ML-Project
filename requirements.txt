@@ -1,0 +1,15 @@
+numpy
+pandas==3.0.6
+scikit-learn
+ucimlrepo
+matplotlib
+seaborn
+xgboost
+torch
+captum
+shap
+pyyaml
+astropy
+opencv-python-headless
+grad-cam
+torchcam

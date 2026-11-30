@@ -1,0 +1,7 @@
+rows 253680, distinct 21-feature profiles 227908, profiles seen more than once 12228
+profiles with conflicting Diabetes_012 labels: 1834 (rows in them: 6120)
+rows that no classifier can get right (minority label inside a conflicting profile): 1945
+[random split] train n=177576 counts=[149592, 3242, 24742] | val n=38052 counts=[32056, 694, 5302] | test n=38052 counts=[32055, 695, 5302]
+[random split] profiles shared train/val 3669, train/test 3782, val/test 1466; test rows whose exact profile is in train: 4909 (12.9%)
+[group split] train n=177575 counts=[149592, 3241, 24742] | val n=38053 counts=[32056, 695, 5302] | test n=38052 counts=[32055, 695, 5302]
+[group split] profiles shared train/val 0, train/test 0, val/test 0; test rows whose exact profile is in train: 0 (0.0%)

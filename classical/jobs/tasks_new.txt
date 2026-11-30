@@ -1,0 +1,11 @@
+3class mog
+3class ordlr
+3class svm --input std7
+3class knn --input std7
+binary mog
+binary svm --input std7
+binary knn --input std7
+3class knn --input std7 --select argmax --tag check_nb
+3class svm --input std7 --select argmax --tag check_nb --seed-base 42 --seeds 1
+3class mog --select argmax --tag check_nb --seed-base 42 --seeds 1
+3class ordlr --select argmax --tag check_nb

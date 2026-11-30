@@ -1,0 +1,694 @@
+config,class,feature,importance
+mlp[raw],No diabetes,HighBP,0.09143903106451035
+mlp[raw],No diabetes,HighChol,0.08478890359401703
+mlp[raw],No diabetes,CholCheck,0.023524075746536255
+mlp[raw],No diabetes,BMI,0.11681286245584488
+mlp[raw],No diabetes,Smoker,0.033169250935316086
+mlp[raw],No diabetes,Stroke,0.010084585286676884
+mlp[raw],No diabetes,HeartDiseaseorAttack,0.02356298826634884
+mlp[raw],No diabetes,PhysActivity,0.030547821894288063
+mlp[raw],No diabetes,Fruits,0.03323318064212799
+mlp[raw],No diabetes,Veggies,0.026262041181325912
+mlp[raw],No diabetes,HvyAlcoholConsump,0.01630198396742344
+mlp[raw],No diabetes,AnyHealthcare,0.011883446015417576
+mlp[raw],No diabetes,NoDocbcCost,0.017055140808224678
+mlp[raw],No diabetes,GenHlth,0.12444683909416199
+mlp[raw],No diabetes,MentHlth,0.019332369789481163
+mlp[raw],No diabetes,PhysHlth,0.027309373021125793
+mlp[raw],No diabetes,DiffWalk,0.023492896929383278
+mlp[raw],No diabetes,Sex,0.04358501732349396
+mlp[raw],No diabetes,Age,0.15396443009376526
+mlp[raw],No diabetes,Education,0.019635040313005447
+mlp[raw],No diabetes,Income,0.06956880539655685
+mlp[raw],Prediabetes,HighBP,0.06532514840364456
+mlp[raw],Prediabetes,HighChol,0.07083957642316818
+mlp[raw],Prediabetes,CholCheck,0.013994378037750721
+mlp[raw],Prediabetes,BMI,0.06885653734207153
+mlp[raw],Prediabetes,Smoker,0.05023054778575897
+mlp[raw],Prediabetes,Stroke,0.021491847932338715
+mlp[raw],Prediabetes,HeartDiseaseorAttack,0.03542385250329971
+mlp[raw],Prediabetes,PhysActivity,0.0483548529446125
+mlp[raw],Prediabetes,Fruits,0.05247732251882553
+mlp[raw],Prediabetes,Veggies,0.03678854554891586
+mlp[raw],Prediabetes,HvyAlcoholConsump,0.022509844973683357
+mlp[raw],Prediabetes,AnyHealthcare,0.01585363782942295
+mlp[raw],Prediabetes,NoDocbcCost,0.03694195672869682
+mlp[raw],Prediabetes,GenHlth,0.08803865313529968
+mlp[raw],Prediabetes,MentHlth,0.03328212723135948
+mlp[raw],Prediabetes,PhysHlth,0.0385298877954483
+mlp[raw],Prediabetes,DiffWalk,0.04960128664970398
+mlp[raw],Prediabetes,Sex,0.062022723257541656
+mlp[raw],Prediabetes,Age,0.09490137547254562
+mlp[raw],Prediabetes,Education,0.031467240303754807
+mlp[raw],Prediabetes,Income,0.06306872516870499
+mlp[raw],Diabetes,HighBP,0.11001212149858475
+mlp[raw],Diabetes,HighChol,0.058074381202459335
+mlp[raw],Diabetes,CholCheck,0.016538523137569427
+mlp[raw],Diabetes,BMI,0.12640367448329926
+mlp[raw],Diabetes,Smoker,0.028552385047078133
+mlp[raw],Diabetes,Stroke,0.01190393976867199
+mlp[raw],Diabetes,HeartDiseaseorAttack,0.056102219969034195
+mlp[raw],Diabetes,PhysActivity,0.033813003450632095
+mlp[raw],Diabetes,Fruits,0.039141248911619186
+mlp[raw],Diabetes,Veggies,0.026260744780302048
+mlp[raw],Diabetes,HvyAlcoholConsump,0.026479901745915413
+mlp[raw],Diabetes,AnyHealthcare,0.00928774569183588
+mlp[raw],Diabetes,NoDocbcCost,0.019190482795238495
+mlp[raw],Diabetes,GenHlth,0.1631436049938202
+mlp[raw],Diabetes,MentHlth,0.02337377518415451
+mlp[raw],Diabetes,PhysHlth,0.03282298147678375
+mlp[raw],Diabetes,DiffWalk,0.048298850655555725
+mlp[raw],Diabetes,Sex,0.049436599016189575
+mlp[raw],Diabetes,Age,0.07656347751617432
+mlp[raw],Diabetes,Education,0.017299041152000427
+mlp[raw],Diabetes,Income,0.027301283553242683
+cnn_small[hand],No diabetes,HighBP,0.11378056555986404
+cnn_small[hand],No diabetes,HighChol,0.10748936235904694
+cnn_small[hand],No diabetes,CholCheck,0.019357921555638313
+cnn_small[hand],No diabetes,BMI,0.1343468874692917
+cnn_small[hand],No diabetes,Smoker,0.026565788313746452
+cnn_small[hand],No diabetes,Stroke,0.007481154520064592
+cnn_small[hand],No diabetes,HeartDiseaseorAttack,0.020312640815973282
+cnn_small[hand],No diabetes,PhysActivity,0.029423099011182785
+cnn_small[hand],No diabetes,Fruits,0.023246299475431442
+cnn_small[hand],No diabetes,Veggies,0.011630745604634285
+cnn_small[hand],No diabetes,HvyAlcoholConsump,0.015383467078208923
+cnn_small[hand],No diabetes,AnyHealthcare,0.00517422566190362
+cnn_small[hand],No diabetes,NoDocbcCost,0.015631433576345444
+cnn_small[hand],No diabetes,GenHlth,0.1965581327676773
+cnn_small[hand],No diabetes,MentHlth,0.008687680587172508
+cnn_small[hand],No diabetes,PhysHlth,0.015483289025723934
+cnn_small[hand],No diabetes,DiffWalk,0.022677194327116013
+cnn_small[hand],No diabetes,Sex,0.047521188855171204
+cnn_small[hand],No diabetes,Age,0.11952272802591324
+cnn_small[hand],No diabetes,Education,0.01246136799454689
+cnn_small[hand],No diabetes,Income,0.04726491868495941
+cnn_small[hand],Prediabetes,HighBP,0.05774534493684769
+cnn_small[hand],Prediabetes,HighChol,0.12189900875091553
+cnn_small[hand],Prediabetes,CholCheck,0.005352924577891827
+cnn_small[hand],Prediabetes,BMI,0.04367874190211296
+cnn_small[hand],Prediabetes,Smoker,0.0701863169670105
+cnn_small[hand],Prediabetes,Stroke,0.04039839655160904
+cnn_small[hand],Prediabetes,HeartDiseaseorAttack,0.04873841255903244
+cnn_small[hand],Prediabetes,PhysActivity,0.055684447288513184
+cnn_small[hand],Prediabetes,Fruits,0.03772576153278351
+cnn_small[hand],Prediabetes,Veggies,0.029160160571336746
+cnn_small[hand],Prediabetes,HvyAlcoholConsump,0.031022772192955017
+cnn_small[hand],Prediabetes,AnyHealthcare,0.009818166494369507
+cnn_small[hand],Prediabetes,NoDocbcCost,0.025530479848384857
+cnn_small[hand],Prediabetes,GenHlth,0.08451905101537704
+cnn_small[hand],Prediabetes,MentHlth,0.018642393872141838
+cnn_small[hand],Prediabetes,PhysHlth,0.055381231009960175
+cnn_small[hand],Prediabetes,DiffWalk,0.06288173794746399
+cnn_small[hand],Prediabetes,Sex,0.07107489556074142
+cnn_small[hand],Prediabetes,Age,0.0736067146062851
+cnn_small[hand],Prediabetes,Education,0.017872517928481102
+cnn_small[hand],Prediabetes,Income,0.039080601185560226
+cnn_small[hand],Diabetes,HighBP,0.13455110788345337
+cnn_small[hand],Diabetes,HighChol,0.04692516103386879
+cnn_small[hand],Diabetes,CholCheck,0.01223292388021946
+cnn_small[hand],Diabetes,BMI,0.13842740654945374
+cnn_small[hand],Diabetes,Smoker,0.03126174211502075
+cnn_small[hand],Diabetes,Stroke,0.018866868689656258
+cnn_small[hand],Diabetes,HeartDiseaseorAttack,0.05657583475112915
+cnn_small[hand],Diabetes,PhysActivity,0.026451585814356804
+cnn_small[hand],Diabetes,Fruits,0.027973666787147522
+cnn_small[hand],Diabetes,Veggies,0.01731124520301819
+cnn_small[hand],Diabetes,HvyAlcoholConsump,0.03206438943743706
+cnn_small[hand],Diabetes,AnyHealthcare,0.008250521495938301
+cnn_small[hand],Diabetes,NoDocbcCost,0.010438340716063976
+cnn_small[hand],Diabetes,GenHlth,0.19650790095329285
+cnn_small[hand],Diabetes,MentHlth,0.01853841170668602
+cnn_small[hand],Diabetes,PhysHlth,0.028956210240721703
+cnn_small[hand],Diabetes,DiffWalk,0.04969367757439613
+cnn_small[hand],Diabetes,Sex,0.07759296149015427
+cnn_small[hand],Diabetes,Age,0.037958916276693344
+cnn_small[hand],Diabetes,Education,0.009521851316094398
+cnn_small[hand],Diabetes,Income,0.01989937201142311
+cnn_small[risk],No diabetes,HighBP,0.1334526389837265
+cnn_small[risk],No diabetes,HighChol,0.11783608049154282
+cnn_small[risk],No diabetes,CholCheck,0.014888064935803413
+cnn_small[risk],No diabetes,BMI,0.11728817969560623
+cnn_small[risk],No diabetes,Smoker,0.014960543252527714
+cnn_small[risk],No diabetes,Stroke,0.013100072741508484
+cnn_small[risk],No diabetes,HeartDiseaseorAttack,0.0244706142693758
+cnn_small[risk],No diabetes,PhysActivity,0.02554767206311226
+cnn_small[risk],No diabetes,Fruits,0.013016986660659313
+cnn_small[risk],No diabetes,Veggies,0.03195369616150856
+cnn_small[risk],No diabetes,HvyAlcoholConsump,0.015785792842507362
+cnn_small[risk],No diabetes,AnyHealthcare,0.0032638844568282366
+cnn_small[risk],No diabetes,NoDocbcCost,0.015560004860162735
+cnn_small[risk],No diabetes,GenHlth,0.18626970052719116
+cnn_small[risk],No diabetes,MentHlth,0.013722753152251244
+cnn_small[risk],No diabetes,PhysHlth,0.021250450983643532
+cnn_small[risk],No diabetes,DiffWalk,0.02317165955901146
+cnn_small[risk],No diabetes,Sex,0.027517657727003098
+cnn_small[risk],No diabetes,Age,0.11963563412427902
+cnn_small[risk],No diabetes,Education,0.009550068527460098
+cnn_small[risk],No diabetes,Income,0.057757895439863205
+cnn_small[risk],Prediabetes,HighBP,0.06739278137683868
+cnn_small[risk],Prediabetes,HighChol,0.11577562987804413
+cnn_small[risk],Prediabetes,CholCheck,0.0054524363949894905
+cnn_small[risk],Prediabetes,BMI,0.04584725201129913
+cnn_small[risk],Prediabetes,Smoker,0.03767146170139313
+cnn_small[risk],Prediabetes,Stroke,0.011727224104106426
+cnn_small[risk],Prediabetes,HeartDiseaseorAttack,0.03858998790383339
+cnn_small[risk],Prediabetes,PhysActivity,0.044692009687423706
+cnn_small[risk],Prediabetes,Fruits,0.03604178875684738
+cnn_small[risk],Prediabetes,Veggies,0.06883606314659119
+cnn_small[risk],Prediabetes,HvyAlcoholConsump,0.02427694760262966
+cnn_small[risk],Prediabetes,AnyHealthcare,0.006512433756142855
+cnn_small[risk],Prediabetes,NoDocbcCost,0.027065934613347054
+cnn_small[risk],Prediabetes,GenHlth,0.09652215242385864
+cnn_small[risk],Prediabetes,MentHlth,0.021365894004702568
+cnn_small[risk],Prediabetes,PhysHlth,0.04184779152274132
+cnn_small[risk],Prediabetes,DiffWalk,0.034958694130182266
+cnn_small[risk],Prediabetes,Sex,0.0693771243095398
+cnn_small[risk],Prediabetes,Age,0.12911741435527802
+cnn_small[risk],Prediabetes,Education,0.028971144929528236
+cnn_small[risk],Prediabetes,Income,0.04795791953802109
+cnn_small[risk],Diabetes,HighBP,0.13664548099040985
+cnn_small[risk],Diabetes,HighChol,0.05120638385415077
+cnn_small[risk],Diabetes,CholCheck,0.012482916004955769
+cnn_small[risk],Diabetes,BMI,0.12817032635211945
+cnn_small[risk],Diabetes,Smoker,0.020103098824620247
+cnn_small[risk],Diabetes,Stroke,0.019277697429060936
+cnn_small[risk],Diabetes,HeartDiseaseorAttack,0.047186773270368576
+cnn_small[risk],Diabetes,PhysActivity,0.025019226595759392
+cnn_small[risk],Diabetes,Fruits,0.024185335263609886
+cnn_small[risk],Diabetes,Veggies,0.02632196620106697
+cnn_small[risk],Diabetes,HvyAlcoholConsump,0.031450655311346054
+cnn_small[risk],Diabetes,AnyHealthcare,0.005789540242403746
+cnn_small[risk],Diabetes,NoDocbcCost,0.008087939582765102
+cnn_small[risk],Diabetes,GenHlth,0.22975023090839386
+cnn_small[risk],Diabetes,MentHlth,0.02526036836206913
+cnn_small[risk],Diabetes,PhysHlth,0.023950012400746346
+cnn_small[risk],Diabetes,DiffWalk,0.0317508764564991
+cnn_small[risk],Diabetes,Sex,0.05573255196213722
+cnn_small[risk],Diabetes,Age,0.05227643996477127
+cnn_small[risk],Diabetes,Education,0.015149840153753757
+cnn_small[risk],Diabetes,Income,0.030202360823750496
+cnn_small[anti],No diabetes,HighBP,0.0919341892004013
+cnn_small[anti],No diabetes,HighChol,0.09126457571983337
+cnn_small[anti],No diabetes,CholCheck,0.016598381102085114
+cnn_small[anti],No diabetes,BMI,0.14424116909503937
+cnn_small[anti],No diabetes,Smoker,0.029759828001260757
+cnn_small[anti],No diabetes,Stroke,0.006008502095937729
+cnn_small[anti],No diabetes,HeartDiseaseorAttack,0.01459889393299818
+cnn_small[anti],No diabetes,PhysActivity,0.03487353026866913
+cnn_small[anti],No diabetes,Fruits,0.0235166996717453
+cnn_small[anti],No diabetes,Veggies,0.010861697606742382
+cnn_small[anti],No diabetes,HvyAlcoholConsump,0.016873130574822426
+cnn_small[anti],No diabetes,AnyHealthcare,0.009225000627338886
+cnn_small[anti],No diabetes,NoDocbcCost,0.011664269492030144
+cnn_small[anti],No diabetes,GenHlth,0.14897386729717255
+cnn_small[anti],No diabetes,MentHlth,0.014369296841323376
+cnn_small[anti],No diabetes,PhysHlth,0.03034621849656105
+cnn_small[anti],No diabetes,DiffWalk,0.03788718208670616
+cnn_small[anti],No diabetes,Sex,0.04915066435933113
+cnn_small[anti],No diabetes,Age,0.12532059848308563
+cnn_small[anti],No diabetes,Education,0.010544462129473686
+cnn_small[anti],No diabetes,Income,0.08198776096105576
+cnn_small[anti],Prediabetes,HighBP,0.060514744371175766
+cnn_small[anti],Prediabetes,HighChol,0.06658580154180527
+cnn_small[anti],Prediabetes,CholCheck,0.0066279456950724125
+cnn_small[anti],Prediabetes,BMI,0.07484163343906403
+cnn_small[anti],Prediabetes,Smoker,0.06924007833003998
+cnn_small[anti],Prediabetes,Stroke,0.02340695448219776
+cnn_small[anti],Prediabetes,HeartDiseaseorAttack,0.050267841666936874
+cnn_small[anti],Prediabetes,PhysActivity,0.06675075739622116
+cnn_small[anti],Prediabetes,Fruits,0.038659367710351944
+cnn_small[anti],Prediabetes,Veggies,0.03523968905210495
+cnn_small[anti],Prediabetes,HvyAlcoholConsump,0.025773754343390465
+cnn_small[anti],Prediabetes,AnyHealthcare,0.010584680363535881
+cnn_small[anti],Prediabetes,NoDocbcCost,0.026786793023347855
+cnn_small[anti],Prediabetes,GenHlth,0.05301549658179283
+cnn_small[anti],Prediabetes,MentHlth,0.03519731014966965
+cnn_small[anti],Prediabetes,PhysHlth,0.058137714862823486
+cnn_small[anti],Prediabetes,DiffWalk,0.03340780735015869
+cnn_small[anti],Prediabetes,Sex,0.0626116693019867
+cnn_small[anti],Prediabetes,Age,0.10471626371145248
+cnn_small[anti],Prediabetes,Education,0.029905393719673157
+cnn_small[anti],Prediabetes,Income,0.06772837042808533
+cnn_small[anti],Diabetes,HighBP,0.11353154480457306
+cnn_small[anti],Diabetes,HighChol,0.05910313129425049
+cnn_small[anti],Diabetes,CholCheck,0.010259488597512245
+cnn_small[anti],Diabetes,BMI,0.12754149734973907
+cnn_small[anti],Diabetes,Smoker,0.02770555578172207
+cnn_small[anti],Diabetes,Stroke,0.013045107014477253
+cnn_small[anti],Diabetes,HeartDiseaseorAttack,0.04798100143671036
+cnn_small[anti],Diabetes,PhysActivity,0.058257270604372025
+cnn_small[anti],Diabetes,Fruits,0.029806936159729958
+cnn_small[anti],Diabetes,Veggies,0.02482260763645172
+cnn_small[anti],Diabetes,HvyAlcoholConsump,0.02576170489192009
+cnn_small[anti],Diabetes,AnyHealthcare,0.009820947423577309
+cnn_small[anti],Diabetes,NoDocbcCost,0.01686924509704113
+cnn_small[anti],Diabetes,GenHlth,0.15171094238758087
+cnn_small[anti],Diabetes,MentHlth,0.03351089730858803
+cnn_small[anti],Diabetes,PhysHlth,0.023222627118229866
+cnn_small[anti],Diabetes,DiffWalk,0.04005837067961693
+cnn_small[anti],Diabetes,Sex,0.06890015304088593
+cnn_small[anti],Diabetes,Age,0.05357234925031662
+cnn_small[anti],Diabetes,Education,0.01740211434662342
+cnn_small[anti],Diabetes,Income,0.047116488218307495
+cnn_small[igtd],No diabetes,HighBP,0.05960659310221672
+cnn_small[igtd],No diabetes,HighChol,0.07125385105609894
+cnn_small[igtd],No diabetes,CholCheck,0.013873698189854622
+cnn_small[igtd],No diabetes,BMI,0.17546063661575317
+cnn_small[igtd],No diabetes,Smoker,0.024135205894708633
+cnn_small[igtd],No diabetes,Stroke,0.007789633236825466
+cnn_small[igtd],No diabetes,HeartDiseaseorAttack,0.020308876410126686
+cnn_small[igtd],No diabetes,PhysActivity,0.01859201304614544
+cnn_small[igtd],No diabetes,Fruits,0.016071761026978493
+cnn_small[igtd],No diabetes,Veggies,0.020897729322314262
+cnn_small[igtd],No diabetes,HvyAlcoholConsump,0.026096483692526817
+cnn_small[igtd],No diabetes,AnyHealthcare,0.006048362702131271
+cnn_small[igtd],No diabetes,NoDocbcCost,0.012287353165447712
+cnn_small[igtd],No diabetes,GenHlth,0.19378995895385742
+cnn_small[igtd],No diabetes,MentHlth,0.010504663921892643
+cnn_small[igtd],No diabetes,PhysHlth,0.02069006860256195
+cnn_small[igtd],No diabetes,DiffWalk,0.027424998581409454
+cnn_small[igtd],No diabetes,Sex,0.043756160885095596
+cnn_small[igtd],No diabetes,Age,0.15520749986171722
+cnn_small[igtd],No diabetes,Education,0.01605922169983387
+cnn_small[igtd],No diabetes,Income,0.060145240277051926
+cnn_small[igtd],Prediabetes,HighBP,0.15119127929210663
+cnn_small[igtd],Prediabetes,HighChol,0.06225641071796417
+cnn_small[igtd],Prediabetes,CholCheck,0.007720361463725567
+cnn_small[igtd],Prediabetes,BMI,0.06043805181980133
+cnn_small[igtd],Prediabetes,Smoker,0.049183230847120285
+cnn_small[igtd],Prediabetes,Stroke,0.02366390824317932
+cnn_small[igtd],Prediabetes,HeartDiseaseorAttack,0.03214298188686371
+cnn_small[igtd],Prediabetes,PhysActivity,0.037129707634449005
+cnn_small[igtd],Prediabetes,Fruits,0.03552664443850517
+cnn_small[igtd],Prediabetes,Veggies,0.021922588348388672
+cnn_small[igtd],Prediabetes,HvyAlcoholConsump,0.017929604277014732
+cnn_small[igtd],Prediabetes,AnyHealthcare,0.012680765241384506
+cnn_small[igtd],Prediabetes,NoDocbcCost,0.024660196155309677
+cnn_small[igtd],Prediabetes,GenHlth,0.07086655497550964
+cnn_small[igtd],Prediabetes,MentHlth,0.03960403800010681
+cnn_small[igtd],Prediabetes,PhysHlth,0.03996753692626953
+cnn_small[igtd],Prediabetes,DiffWalk,0.09965638816356659
+cnn_small[igtd],Prediabetes,Sex,0.06884998083114624
+cnn_small[igtd],Prediabetes,Age,0.09773912280797958
+cnn_small[igtd],Prediabetes,Education,0.026847701519727707
+cnn_small[igtd],Prediabetes,Income,0.020022958517074585
+cnn_small[igtd],Diabetes,HighBP,0.13949495553970337
+cnn_small[igtd],Diabetes,HighChol,0.039967071264982224
+cnn_small[igtd],Diabetes,CholCheck,0.008993747644126415
+cnn_small[igtd],Diabetes,BMI,0.15853136777877808
+cnn_small[igtd],Diabetes,Smoker,0.02620561048388481
+cnn_small[igtd],Diabetes,Stroke,0.018420115113258362
+cnn_small[igtd],Diabetes,HeartDiseaseorAttack,0.03305145725607872
+cnn_small[igtd],Diabetes,PhysActivity,0.01966824010014534
+cnn_small[igtd],Diabetes,Fruits,0.018422020599246025
+cnn_small[igtd],Diabetes,Veggies,0.017485426738858223
+cnn_small[igtd],Diabetes,HvyAlcoholConsump,0.029071249067783356
+cnn_small[igtd],Diabetes,AnyHealthcare,0.008131681010127068
+cnn_small[igtd],Diabetes,NoDocbcCost,0.010933845303952694
+cnn_small[igtd],Diabetes,GenHlth,0.19014209508895874
+cnn_small[igtd],Diabetes,MentHlth,0.0337110310792923
+cnn_small[igtd],Diabetes,PhysHlth,0.016052477061748505
+cnn_small[igtd],Diabetes,DiffWalk,0.04963359981775284
+cnn_small[igtd],Diabetes,Sex,0.06725521385669708
+cnn_small[igtd],Diabetes,Age,0.05486563593149185
+cnn_small[igtd],Diabetes,Education,0.006576836109161377
+cnn_small[igtd],Diabetes,Income,0.05338634178042412
+cnn_small[deepinsight:tsne:7],No diabetes,HighBP,0.11745554208755493
+cnn_small[deepinsight:tsne:7],No diabetes,HighChol,0.09099986404180527
+cnn_small[deepinsight:tsne:7],No diabetes,CholCheck,0.015138166956603527
+cnn_small[deepinsight:tsne:7],No diabetes,BMI,0.13466642796993256
+cnn_small[deepinsight:tsne:7],No diabetes,Smoker,0.02593321166932583
+cnn_small[deepinsight:tsne:7],No diabetes,Stroke,0.004302766174077988
+cnn_small[deepinsight:tsne:7],No diabetes,HeartDiseaseorAttack,0.024591168388724327
+cnn_small[deepinsight:tsne:7],No diabetes,PhysActivity,0.01421692967414856
+cnn_small[deepinsight:tsne:7],No diabetes,Fruits,0.012630505487322807
+cnn_small[deepinsight:tsne:7],No diabetes,Veggies,0.0043574972078204155
+cnn_small[deepinsight:tsne:7],No diabetes,HvyAlcoholConsump,0.013790671713650227
+cnn_small[deepinsight:tsne:7],No diabetes,AnyHealthcare,0.010912928730249405
+cnn_small[deepinsight:tsne:7],No diabetes,NoDocbcCost,0.03183547407388687
+cnn_small[deepinsight:tsne:7],No diabetes,GenHlth,0.17380163073539734
+cnn_small[deepinsight:tsne:7],No diabetes,MentHlth,0.01482886541634798
+cnn_small[deepinsight:tsne:7],No diabetes,PhysHlth,0.01563854143023491
+cnn_small[deepinsight:tsne:7],No diabetes,DiffWalk,0.013386796228587627
+cnn_small[deepinsight:tsne:7],No diabetes,Sex,0.04348262399435043
+cnn_small[deepinsight:tsne:7],No diabetes,Age,0.15364207327365875
+cnn_small[deepinsight:tsne:7],No diabetes,Education,0.015130000188946724
+cnn_small[deepinsight:tsne:7],No diabetes,Income,0.06925837695598602
+cnn_small[deepinsight:tsne:7],Prediabetes,HighBP,0.0766448974609375
+cnn_small[deepinsight:tsne:7],Prediabetes,HighChol,0.06800675392150879
+cnn_small[deepinsight:tsne:7],Prediabetes,CholCheck,0.005401039961725473
+cnn_small[deepinsight:tsne:7],Prediabetes,BMI,0.062030427157878876
+cnn_small[deepinsight:tsne:7],Prediabetes,Smoker,0.02735638990998268
+cnn_small[deepinsight:tsne:7],Prediabetes,Stroke,0.01559369545429945
+cnn_small[deepinsight:tsne:7],Prediabetes,HeartDiseaseorAttack,0.03227370232343674
+cnn_small[deepinsight:tsne:7],Prediabetes,PhysActivity,0.02385588549077511
+cnn_small[deepinsight:tsne:7],Prediabetes,Fruits,0.009949930012226105
+cnn_small[deepinsight:tsne:7],Prediabetes,Veggies,0.01132750604301691
+cnn_small[deepinsight:tsne:7],Prediabetes,HvyAlcoholConsump,0.020604131743311882
+cnn_small[deepinsight:tsne:7],Prediabetes,AnyHealthcare,0.01655079796910286
+cnn_small[deepinsight:tsne:7],Prediabetes,NoDocbcCost,0.04911831393837929
+cnn_small[deepinsight:tsne:7],Prediabetes,GenHlth,0.07680753618478775
+cnn_small[deepinsight:tsne:7],Prediabetes,MentHlth,0.06797651201486588
+cnn_small[deepinsight:tsne:7],Prediabetes,PhysHlth,0.05856058746576309
+cnn_small[deepinsight:tsne:7],Prediabetes,DiffWalk,0.11284191906452179
+cnn_small[deepinsight:tsne:7],Prediabetes,Sex,0.05484350398182869
+cnn_small[deepinsight:tsne:7],Prediabetes,Age,0.12846386432647705
+cnn_small[deepinsight:tsne:7],Prediabetes,Education,0.033753056079149246
+cnn_small[deepinsight:tsne:7],Prediabetes,Income,0.04803963750600815
+cnn_small[deepinsight:tsne:7],Diabetes,HighBP,0.14443615078926086
+cnn_small[deepinsight:tsne:7],Diabetes,HighChol,0.059282198548316956
+cnn_small[deepinsight:tsne:7],Diabetes,CholCheck,0.007924295961856842
+cnn_small[deepinsight:tsne:7],Diabetes,BMI,0.12237896025180817
+cnn_small[deepinsight:tsne:7],Diabetes,Smoker,0.030619816854596138
+cnn_small[deepinsight:tsne:7],Diabetes,Stroke,0.013026522472500801
+cnn_small[deepinsight:tsne:7],Diabetes,HeartDiseaseorAttack,0.04233495891094208
+cnn_small[deepinsight:tsne:7],Diabetes,PhysActivity,0.01761391945183277
+cnn_small[deepinsight:tsne:7],Diabetes,Fruits,0.016373997554183006
+cnn_small[deepinsight:tsne:7],Diabetes,Veggies,0.006073939613997936
+cnn_small[deepinsight:tsne:7],Diabetes,HvyAlcoholConsump,0.022248422726988792
+cnn_small[deepinsight:tsne:7],Diabetes,AnyHealthcare,0.009771257638931274
+cnn_small[deepinsight:tsne:7],Diabetes,NoDocbcCost,0.02120055817067623
+cnn_small[deepinsight:tsne:7],Diabetes,GenHlth,0.1772155463695526
+cnn_small[deepinsight:tsne:7],Diabetes,MentHlth,0.03072739765048027
+cnn_small[deepinsight:tsne:7],Diabetes,PhysHlth,0.0265179593116045
+cnn_small[deepinsight:tsne:7],Diabetes,DiffWalk,0.0712597593665123
+cnn_small[deepinsight:tsne:7],Diabetes,Sex,0.0641365647315979
+cnn_small[deepinsight:tsne:7],Diabetes,Age,0.06120990216732025
+cnn_small[deepinsight:tsne:7],Diabetes,Education,0.01496232021600008
+cnn_small[deepinsight:tsne:7],Diabetes,Income,0.04068559780716896
+cnn_small[random:0],No diabetes,HighBP,0.08302096277475357
+cnn_small[random:0],No diabetes,HighChol,0.10190652310848236
+cnn_small[random:0],No diabetes,CholCheck,0.012216841802001
+cnn_small[random:0],No diabetes,BMI,0.14469210803508759
+cnn_small[random:0],No diabetes,Smoker,0.010377449914813042
+cnn_small[random:0],No diabetes,Stroke,0.008018076419830322
+cnn_small[random:0],No diabetes,HeartDiseaseorAttack,0.012668507173657417
+cnn_small[random:0],No diabetes,PhysActivity,0.044643327593803406
+cnn_small[random:0],No diabetes,Fruits,0.017911812290549278
+cnn_small[random:0],No diabetes,Veggies,0.022381139919161797
+cnn_small[random:0],No diabetes,HvyAlcoholConsump,0.01689559780061245
+cnn_small[random:0],No diabetes,AnyHealthcare,0.002427873434498906
+cnn_small[random:0],No diabetes,NoDocbcCost,0.009678483940660954
+cnn_small[random:0],No diabetes,GenHlth,0.19186796247959137
+cnn_small[random:0],No diabetes,MentHlth,0.005174317397177219
+cnn_small[random:0],No diabetes,PhysHlth,0.01603921316564083
+cnn_small[random:0],No diabetes,DiffWalk,0.02041025273501873
+cnn_small[random:0],No diabetes,Sex,0.05169740691781044
+cnn_small[random:0],No diabetes,Age,0.12906543910503387
+cnn_small[random:0],No diabetes,Education,0.022463494911789894
+cnn_small[random:0],No diabetes,Income,0.07644319534301758
+cnn_small[random:0],Prediabetes,HighBP,0.0378120057284832
+cnn_small[random:0],Prediabetes,HighChol,0.11956273019313812
+cnn_small[random:0],Prediabetes,CholCheck,0.007273041643202305
+cnn_small[random:0],Prediabetes,BMI,0.08631356060504913
+cnn_small[random:0],Prediabetes,Smoker,0.01668364740908146
+cnn_small[random:0],Prediabetes,Stroke,0.009364839643239975
+cnn_small[random:0],Prediabetes,HeartDiseaseorAttack,0.026941774412989616
+cnn_small[random:0],Prediabetes,PhysActivity,0.07015058398246765
+cnn_small[random:0],Prediabetes,Fruits,0.04127250984311104
+cnn_small[random:0],Prediabetes,Veggies,0.034690916538238525
+cnn_small[random:0],Prediabetes,HvyAlcoholConsump,0.010783585719764233
+cnn_small[random:0],Prediabetes,AnyHealthcare,0.004497704561799765
+cnn_small[random:0],Prediabetes,NoDocbcCost,0.035874687135219574
+cnn_small[random:0],Prediabetes,GenHlth,0.08644407987594604
+cnn_small[random:0],Prediabetes,MentHlth,0.027031391859054565
+cnn_small[random:0],Prediabetes,PhysHlth,0.0344071201980114
+cnn_small[random:0],Prediabetes,DiffWalk,0.02980865351855755
+cnn_small[random:0],Prediabetes,Sex,0.04290522262454033
+cnn_small[random:0],Prediabetes,Age,0.15417444705963135
+cnn_small[random:0],Prediabetes,Education,0.04346764087677002
+cnn_small[random:0],Prediabetes,Income,0.08053986728191376
+cnn_small[random:0],Diabetes,HighBP,0.11123371124267578
+cnn_small[random:0],Diabetes,HighChol,0.054258428514003754
+cnn_small[random:0],Diabetes,CholCheck,0.009110147133469582
+cnn_small[random:0],Diabetes,BMI,0.1662319153547287
+cnn_small[random:0],Diabetes,Smoker,0.0133567089214921
+cnn_small[random:0],Diabetes,Stroke,0.01331754494458437
+cnn_small[random:0],Diabetes,HeartDiseaseorAttack,0.03669903427362442
+cnn_small[random:0],Diabetes,PhysActivity,0.02590923197567463
+cnn_small[random:0],Diabetes,Fruits,0.021869126707315445
+cnn_small[random:0],Diabetes,Veggies,0.012331289239227772
+cnn_small[random:0],Diabetes,HvyAlcoholConsump,0.024981683120131493
+cnn_small[random:0],Diabetes,AnyHealthcare,0.004256426356732845
+cnn_small[random:0],Diabetes,NoDocbcCost,0.03494119644165039
+cnn_small[random:0],Diabetes,GenHlth,0.21665620803833008
+cnn_small[random:0],Diabetes,MentHlth,0.02572396770119667
+cnn_small[random:0],Diabetes,PhysHlth,0.015358103439211845
+cnn_small[random:0],Diabetes,DiffWalk,0.022411011159420013
+cnn_small[random:0],Diabetes,Sex,0.08197817951440811
+cnn_small[random:0],Diabetes,Age,0.04780881479382515
+cnn_small[random:0],Diabetes,Education,0.013329788111150265
+cnn_small[random:0],Diabetes,Income,0.04823749139904976
+cnn_small[random:1],No diabetes,HighBP,0.10830356925725937
+cnn_small[random:1],No diabetes,HighChol,0.08706725388765335
+cnn_small[random:1],No diabetes,CholCheck,0.014130526222288609
+cnn_small[random:1],No diabetes,BMI,0.12245697528123856
+cnn_small[random:1],No diabetes,Smoker,0.041399359703063965
+cnn_small[random:1],No diabetes,Stroke,0.00738765113055706
+cnn_small[random:1],No diabetes,HeartDiseaseorAttack,0.01266863290220499
+cnn_small[random:1],No diabetes,PhysActivity,0.04499943554401398
+cnn_small[random:1],No diabetes,Fruits,0.006477129179984331
+cnn_small[random:1],No diabetes,Veggies,0.015748828649520874
+cnn_small[random:1],No diabetes,HvyAlcoholConsump,0.027983104810118675
+cnn_small[random:1],No diabetes,AnyHealthcare,0.01005066093057394
+cnn_small[random:1],No diabetes,NoDocbcCost,0.025744864717125893
+cnn_small[random:1],No diabetes,GenHlth,0.16616715490818024
+cnn_small[random:1],No diabetes,MentHlth,0.0062374030239880085
+cnn_small[random:1],No diabetes,PhysHlth,0.005593827459961176
+cnn_small[random:1],No diabetes,DiffWalk,0.017753176391124725
+cnn_small[random:1],No diabetes,Sex,0.046386051923036575
+cnn_small[random:1],No diabetes,Age,0.16430827975273132
+cnn_small[random:1],No diabetes,Education,0.016120441257953644
+cnn_small[random:1],No diabetes,Income,0.053015656769275665
+cnn_small[random:1],Prediabetes,HighBP,0.09348082542419434
+cnn_small[random:1],Prediabetes,HighChol,0.05726121738553047
+cnn_small[random:1],Prediabetes,CholCheck,0.005738332401961088
+cnn_small[random:1],Prediabetes,BMI,0.04521244391798973
+cnn_small[random:1],Prediabetes,Smoker,0.056062594056129456
+cnn_small[random:1],Prediabetes,Stroke,0.015168201178312302
+cnn_small[random:1],Prediabetes,HeartDiseaseorAttack,0.024698279798030853
+cnn_small[random:1],Prediabetes,PhysActivity,0.041607990860939026
+cnn_small[random:1],Prediabetes,Fruits,0.033055007457733154
+cnn_small[random:1],Prediabetes,Veggies,0.0668945237994194
+cnn_small[random:1],Prediabetes,HvyAlcoholConsump,0.017506208270788193
+cnn_small[random:1],Prediabetes,AnyHealthcare,0.011067088693380356
+cnn_small[random:1],Prediabetes,NoDocbcCost,0.04932931810617447
+cnn_small[random:1],Prediabetes,GenHlth,0.09379120916128159
+cnn_small[random:1],Prediabetes,MentHlth,0.033210523426532745
+cnn_small[random:1],Prediabetes,PhysHlth,0.013394011184573174
+cnn_small[random:1],Prediabetes,DiffWalk,0.08172748982906342
+cnn_small[random:1],Prediabetes,Sex,0.06501825153827667
+cnn_small[random:1],Prediabetes,Age,0.1178213506937027
+cnn_small[random:1],Prediabetes,Education,0.03841575235128403
+cnn_small[random:1],Prediabetes,Income,0.03953919559717178
+cnn_small[random:1],Diabetes,HighBP,0.14876466989517212
+cnn_small[random:1],Diabetes,HighChol,0.0498119480907917
+cnn_small[random:1],Diabetes,CholCheck,0.009917833842337132
+cnn_small[random:1],Diabetes,BMI,0.11609110981225967
+cnn_small[random:1],Diabetes,Smoker,0.05581115186214447
+cnn_small[random:1],Diabetes,Stroke,0.010631539858877659
+cnn_small[random:1],Diabetes,HeartDiseaseorAttack,0.02964545600116253
+cnn_small[random:1],Diabetes,PhysActivity,0.04217029735445976
+cnn_small[random:1],Diabetes,Fruits,0.017790209501981735
+cnn_small[random:1],Diabetes,Veggies,0.037711482495069504
+cnn_small[random:1],Diabetes,HvyAlcoholConsump,0.022799678146839142
+cnn_small[random:1],Diabetes,AnyHealthcare,0.012051899917423725
+cnn_small[random:1],Diabetes,NoDocbcCost,0.01579085737466812
+cnn_small[random:1],Diabetes,GenHlth,0.1926591843366623
+cnn_small[random:1],Diabetes,MentHlth,0.018551809713244438
+cnn_small[random:1],Diabetes,PhysHlth,0.005587798543274403
+cnn_small[random:1],Diabetes,DiffWalk,0.05183295160531998
+cnn_small[random:1],Diabetes,Sex,0.07457105070352554
+cnn_small[random:1],Diabetes,Age,0.04759179800748825
+cnn_small[random:1],Diabetes,Education,0.014468875713646412
+cnn_small[random:1],Diabetes,Income,0.0257483571767807
+cnn_medeiros[deepinsight:tsne:7],No diabetes,HighBP,0.09666348248720169
+cnn_medeiros[deepinsight:tsne:7],No diabetes,HighChol,0.10927975922822952
+cnn_medeiros[deepinsight:tsne:7],No diabetes,CholCheck,0.024770446121692657
+cnn_medeiros[deepinsight:tsne:7],No diabetes,BMI,0.13167299330234528
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Smoker,0.046206992119550705
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Stroke,0.007237305399030447
+cnn_medeiros[deepinsight:tsne:7],No diabetes,HeartDiseaseorAttack,0.013101790100336075
+cnn_medeiros[deepinsight:tsne:7],No diabetes,PhysActivity,0.009206141345202923
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Fruits,0.01229290384799242
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Veggies,0.009014753624796867
+cnn_medeiros[deepinsight:tsne:7],No diabetes,HvyAlcoholConsump,0.012411586940288544
+cnn_medeiros[deepinsight:tsne:7],No diabetes,AnyHealthcare,0.03514450788497925
+cnn_medeiros[deepinsight:tsne:7],No diabetes,NoDocbcCost,0.03184298053383827
+cnn_medeiros[deepinsight:tsne:7],No diabetes,GenHlth,0.1601812094449997
+cnn_medeiros[deepinsight:tsne:7],No diabetes,MentHlth,0.012102574110031128
+cnn_medeiros[deepinsight:tsne:7],No diabetes,PhysHlth,0.007389585021883249
+cnn_medeiros[deepinsight:tsne:7],No diabetes,DiffWalk,0.029700644314289093
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Sex,0.0564311146736145
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Age,0.12193417549133301
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Education,0.018057435750961304
+cnn_medeiros[deepinsight:tsne:7],No diabetes,Income,0.05535763129591942
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,HighBP,0.09383196383714676
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,HighChol,0.10764773190021515
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,CholCheck,0.019426928833127022
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,BMI,0.07124374806880951
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Smoker,0.04170527309179306
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Stroke,0.02021103724837303
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,HeartDiseaseorAttack,0.02887539006769657
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,PhysActivity,0.03381812572479248
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Fruits,0.012783831916749477
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Veggies,0.020891444757580757
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,HvyAlcoholConsump,0.014293324202299118
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,AnyHealthcare,0.021068215370178223
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,NoDocbcCost,0.042300350964069366
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,GenHlth,0.07444730401039124
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,MentHlth,0.03700780123472214
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,PhysHlth,0.034074410796165466
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,DiffWalk,0.06279779225587845
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Sex,0.032038282603025436
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Age,0.13779667019844055
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Education,0.033865515142679214
+cnn_medeiros[deepinsight:tsne:7],Prediabetes,Income,0.05987490341067314
+cnn_medeiros[deepinsight:tsne:7],Diabetes,HighBP,0.15345560014247894
+cnn_medeiros[deepinsight:tsne:7],Diabetes,HighChol,0.08241596072912216
+cnn_medeiros[deepinsight:tsne:7],Diabetes,CholCheck,0.01195756159722805
+cnn_medeiros[deepinsight:tsne:7],Diabetes,BMI,0.13310326635837555
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Smoker,0.04124828800559044
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Stroke,0.01344001479446888
+cnn_medeiros[deepinsight:tsne:7],Diabetes,HeartDiseaseorAttack,0.030370354652404785
+cnn_medeiros[deepinsight:tsne:7],Diabetes,PhysActivity,0.017246199771761894
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Fruits,0.01771095208823681
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Veggies,0.005488788243383169
+cnn_medeiros[deepinsight:tsne:7],Diabetes,HvyAlcoholConsump,0.018053259700536728
+cnn_medeiros[deepinsight:tsne:7],Diabetes,AnyHealthcare,0.03441778942942619
+cnn_medeiros[deepinsight:tsne:7],Diabetes,NoDocbcCost,0.019927095621824265
+cnn_medeiros[deepinsight:tsne:7],Diabetes,GenHlth,0.18038354814052582
+cnn_medeiros[deepinsight:tsne:7],Diabetes,MentHlth,0.031001072376966476
+cnn_medeiros[deepinsight:tsne:7],Diabetes,PhysHlth,0.016485651955008507
+cnn_medeiros[deepinsight:tsne:7],Diabetes,DiffWalk,0.0467388853430748
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Sex,0.06382512301206589
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Age,0.04246155172586441
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Education,0.010447616688907146
+cnn_medeiros[deepinsight:tsne:7],Diabetes,Income,0.02982146292924881
+cnn_wang[hand],No diabetes,HighBP,0.08630942553281784
+cnn_wang[hand],No diabetes,HighChol,0.14942392706871033
+cnn_wang[hand],No diabetes,CholCheck,0.00801311619579792
+cnn_wang[hand],No diabetes,BMI,0.11039309948682785
+cnn_wang[hand],No diabetes,Smoker,0.05824294313788414
+cnn_wang[hand],No diabetes,Stroke,0.01761068031191826
+cnn_wang[hand],No diabetes,HeartDiseaseorAttack,0.027803322300314903
+cnn_wang[hand],No diabetes,PhysActivity,0.03308749198913574
+cnn_wang[hand],No diabetes,Fruits,0.04699414223432541
+cnn_wang[hand],No diabetes,Veggies,0.021702105179429054
+cnn_wang[hand],No diabetes,HvyAlcoholConsump,0.01718984544277191
+cnn_wang[hand],No diabetes,AnyHealthcare,0.008667872287333012
+cnn_wang[hand],No diabetes,NoDocbcCost,0.009768228977918625
+cnn_wang[hand],No diabetes,GenHlth,0.16296230256557465
+cnn_wang[hand],No diabetes,MentHlth,0.007303233258426189
+cnn_wang[hand],No diabetes,PhysHlth,0.0216282457113266
+cnn_wang[hand],No diabetes,DiffWalk,0.017661910504102707
+cnn_wang[hand],No diabetes,Sex,0.04069947451353073
+cnn_wang[hand],No diabetes,Age,0.08800221234560013
+cnn_wang[hand],No diabetes,Education,0.015234379097819328
+cnn_wang[hand],No diabetes,Income,0.05130210518836975
+cnn_wang[hand],Prediabetes,HighBP,0.11488691717386246
+cnn_wang[hand],Prediabetes,HighChol,0.10438910871744156
+cnn_wang[hand],Prediabetes,CholCheck,0.009187388233840466
+cnn_wang[hand],Prediabetes,BMI,0.06979289650917053
+cnn_wang[hand],Prediabetes,Smoker,0.039937425404787064
+cnn_wang[hand],Prediabetes,Stroke,0.024790441617369652
+cnn_wang[hand],Prediabetes,HeartDiseaseorAttack,0.024927522987127304
+cnn_wang[hand],Prediabetes,PhysActivity,0.05216164141893387
+cnn_wang[hand],Prediabetes,Fruits,0.04619922116398811
+cnn_wang[hand],Prediabetes,Veggies,0.028348468244075775
+cnn_wang[hand],Prediabetes,HvyAlcoholConsump,0.027225099503993988
+cnn_wang[hand],Prediabetes,AnyHealthcare,0.011223634704947472
+cnn_wang[hand],Prediabetes,NoDocbcCost,0.03836294263601303
+cnn_wang[hand],Prediabetes,GenHlth,0.11050599813461304
+cnn_wang[hand],Prediabetes,MentHlth,0.044063691049814224
+cnn_wang[hand],Prediabetes,PhysHlth,0.04514080286026001
+cnn_wang[hand],Prediabetes,DiffWalk,0.042861539870500565
+cnn_wang[hand],Prediabetes,Sex,0.05383581668138504
+cnn_wang[hand],Prediabetes,Age,0.061261873692274094
+cnn_wang[hand],Prediabetes,Education,0.01461099460721016
+cnn_wang[hand],Prediabetes,Income,0.036286722868680954
+cnn_wang[hand],Diabetes,HighBP,0.11850306391716003
+cnn_wang[hand],Diabetes,HighChol,0.14267738163471222
+cnn_wang[hand],Diabetes,CholCheck,0.012084019370377064
+cnn_wang[hand],Diabetes,BMI,0.12479802966117859
+cnn_wang[hand],Diabetes,Smoker,0.04175783321261406
+cnn_wang[hand],Diabetes,Stroke,0.024540504440665245
+cnn_wang[hand],Diabetes,HeartDiseaseorAttack,0.0352267324924469
+cnn_wang[hand],Diabetes,PhysActivity,0.021713031455874443
+cnn_wang[hand],Diabetes,Fruits,0.03832393139600754
+cnn_wang[hand],Diabetes,Veggies,0.01711297407746315
+cnn_wang[hand],Diabetes,HvyAlcoholConsump,0.027478894218802452
+cnn_wang[hand],Diabetes,AnyHealthcare,0.0065487585961818695
+cnn_wang[hand],Diabetes,NoDocbcCost,0.022534029558300972
+cnn_wang[hand],Diabetes,GenHlth,0.17378966510295868
+cnn_wang[hand],Diabetes,MentHlth,0.0281833428889513
+cnn_wang[hand],Diabetes,PhysHlth,0.022285936400294304
+cnn_wang[hand],Diabetes,DiffWalk,0.02037976123392582
+cnn_wang[hand],Diabetes,Sex,0.05247439816594124
+cnn_wang[hand],Diabetes,Age,0.03145081177353859
+cnn_wang[hand],Diabetes,Education,0.011815637350082397
+cnn_wang[hand],Diabetes,Income,0.026321211829781532
+cnn_wang[igtd],No diabetes,HighBP,0.07562590390443802
+cnn_wang[igtd],No diabetes,HighChol,0.11994164437055588
+cnn_wang[igtd],No diabetes,CholCheck,0.015624542720615864
+cnn_wang[igtd],No diabetes,BMI,0.11984949558973312
+cnn_wang[igtd],No diabetes,Smoker,0.02653331123292446
+cnn_wang[igtd],No diabetes,Stroke,0.005273047834634781
+cnn_wang[igtd],No diabetes,HeartDiseaseorAttack,0.035519637167453766
+cnn_wang[igtd],No diabetes,PhysActivity,0.03130124881863594
+cnn_wang[igtd],No diabetes,Fruits,0.04303862527012825
+cnn_wang[igtd],No diabetes,Veggies,0.05643805116415024
+cnn_wang[igtd],No diabetes,HvyAlcoholConsump,0.02473931387066841
+cnn_wang[igtd],No diabetes,AnyHealthcare,0.00543754268437624
+cnn_wang[igtd],No diabetes,NoDocbcCost,0.011099464260041714
+cnn_wang[igtd],No diabetes,GenHlth,0.14776551723480225
+cnn_wang[igtd],No diabetes,MentHlth,0.015819290652871132
+cnn_wang[igtd],No diabetes,PhysHlth,0.012615297921001911
+cnn_wang[igtd],No diabetes,DiffWalk,0.050096578896045685
+cnn_wang[igtd],No diabetes,Sex,0.049936581403017044
+cnn_wang[igtd],No diabetes,Age,0.09160531312227249
+cnn_wang[igtd],No diabetes,Education,0.01274275965988636
+cnn_wang[igtd],No diabetes,Income,0.04899685084819794
+cnn_wang[igtd],Prediabetes,HighBP,0.10071467608213425
+cnn_wang[igtd],Prediabetes,HighChol,0.07254941761493683
+cnn_wang[igtd],Prediabetes,CholCheck,0.005321110133081675
+cnn_wang[igtd],Prediabetes,BMI,0.1130928322672844
+cnn_wang[igtd],Prediabetes,Smoker,0.050232693552970886
+cnn_wang[igtd],Prediabetes,Stroke,0.02504943311214447
+cnn_wang[igtd],Prediabetes,HeartDiseaseorAttack,0.051768459379673004
+cnn_wang[igtd],Prediabetes,PhysActivity,0.034115031361579895
+cnn_wang[igtd],Prediabetes,Fruits,0.04263754561543465
+cnn_wang[igtd],Prediabetes,Veggies,0.0494823195040226
+cnn_wang[igtd],Prediabetes,HvyAlcoholConsump,0.04806991666555405
+cnn_wang[igtd],Prediabetes,AnyHealthcare,0.014264890924096107
+cnn_wang[igtd],Prediabetes,NoDocbcCost,0.016851074993610382
+cnn_wang[igtd],Prediabetes,GenHlth,0.14131774008274078
+cnn_wang[igtd],Prediabetes,MentHlth,0.03974364325404167
+cnn_wang[igtd],Prediabetes,PhysHlth,0.023413173854351044
+cnn_wang[igtd],Prediabetes,DiffWalk,0.053015924990177155
+cnn_wang[igtd],Prediabetes,Sex,0.057738885283470154
+cnn_wang[igtd],Prediabetes,Age,0.03383933752775192
+cnn_wang[igtd],Prediabetes,Education,0.010705830529332161
+cnn_wang[igtd],Prediabetes,Income,0.01607617735862732
+cnn_wang[igtd],Diabetes,HighBP,0.08634868264198303
+cnn_wang[igtd],Diabetes,HighChol,0.09468444436788559
+cnn_wang[igtd],Diabetes,CholCheck,0.009944935329258442
+cnn_wang[igtd],Diabetes,BMI,0.12888751924037933
+cnn_wang[igtd],Diabetes,Smoker,0.03994395583868027
+cnn_wang[igtd],Diabetes,Stroke,0.015803897753357887
+cnn_wang[igtd],Diabetes,HeartDiseaseorAttack,0.04728975147008896
+cnn_wang[igtd],Diabetes,PhysActivity,0.03255271539092064
+cnn_wang[igtd],Diabetes,Fruits,0.04841312766075134
+cnn_wang[igtd],Diabetes,Veggies,0.055541906505823135
+cnn_wang[igtd],Diabetes,HvyAlcoholConsump,0.03944810852408409
+cnn_wang[igtd],Diabetes,AnyHealthcare,0.008984108455479145
+cnn_wang[igtd],Diabetes,NoDocbcCost,0.007834377698600292
+cnn_wang[igtd],Diabetes,GenHlth,0.15330232679843903
+cnn_wang[igtd],Diabetes,MentHlth,0.027730729430913925
+cnn_wang[igtd],Diabetes,PhysHlth,0.011501267552375793
+cnn_wang[igtd],Diabetes,DiffWalk,0.05535699054598808
+cnn_wang[igtd],Diabetes,Sex,0.05606265366077423
+cnn_wang[igtd],Diabetes,Age,0.04664408043026924
+cnn_wang[igtd],Diabetes,Education,0.004094937350600958
+cnn_wang[igtd],Diabetes,Income,0.029629407450556755

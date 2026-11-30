@@ -1,0 +1,7 @@
+data/raw/
+runs/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+old_split_1127/
